@@ -1,0 +1,28 @@
+{
+    "schema": "1.0",
+    "type": "whmcs-gateways",
+    "name": "bancointerboleto",
+    "license": "GPL-3.0",
+    "category": "payments",
+    "description": {
+        "name": "Banco Inter - Boleto",
+        "tagline": "Integracao de boleto com Banco Inter",
+        "long": "Gateway de boleto Banco Inter para WHMCS com emissao automatica, webhook, linha digitavel, PDF do boleto e suporte ao envio por email.",
+        "features": [
+            "Emissao automatica de boleto para faturas do WHMCS.",
+            "Webhook para conciliacao de pagamentos.",
+            "Linha digitavel e PDF do boleto no email e na area do cliente.",
+            "Upload de certificado e client key pelo addon administrativo."
+        ]
+    },
+    "support": {
+        "homepage": "https://github.com/todasolucao/boleto-whmcs-banco-inter",
+        "support_url": "https://github.com/todasolucao/boleto-whmcs-banco-inter/issues"
+    },
+    "authors": [
+        {
+            "name": "Contributors",
+            "homepage": "https://github.com/todasolucao/boleto-whmcs-banco-inter"
+        }
+    ]
+}

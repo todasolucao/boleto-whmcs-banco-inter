@@ -1,0 +1,4 @@
+.DS_Store
+modules/gateways/bancointerboleto/storage/*
+!modules/gateways/bancointerboleto/storage/.htaccess
+!modules/gateways/bancointerboleto/storage/index.php
